@@ -16,8 +16,8 @@ y métodos.
 Jugador jugador;                      // Instancia del jugador
 ArrayList<Objeto> objetos;            // Lista de objetos (planetas) en pantalla
 ArrayList<Particula> particulas;      // Lista de partículas para efectos visuales
-int numObjetos = 35;                  // Número de objetos a generar
-float umbralDistancia = 45;           // Umbral base para detectar proximidad
+int numObjetos = 350;                  // Número de objetos a generar
+float umbralDistancia = 42.5;           // Umbral base para detectar proximidad
 int contadorPlanetas = 0;             // Contador de planetas "comidos"
 
 // Paleta de colores para los objetos
